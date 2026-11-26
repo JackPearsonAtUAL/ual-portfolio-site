@@ -1,4 +1,4 @@
-:root{
+[data-theme="light"]{
     --bg-color: #ebebeb;
 
     --primary-color: #B434F1;
@@ -8,7 +8,21 @@
     --secondary-light-color: #ffc080;
     --secondary-dark-color: #b33300;
     
-    --text-color: #1a1a1a;
+    --text-color: #141414;
+    --active-link-color: #3b3a46;
+    --hover-link-color: #454a63;
+}
+[data-theme="dark"]{
+    --bg-color: #141414;
+
+    --primary-color: #7a0caf;
+    --primary-light-color: #85138e;
+    --primary-dark-color: #6c0d9c;
+    --secondary-color: #882f00;
+    --secondary-light-color: #773c00;
+    --secondary-dark-color: #8c2800;
+    
+    --text-color: #ebebeb;
     --active-link-color: #3b3a46;
     --hover-link-color: #454a63;
 }
@@ -73,10 +87,15 @@ header{
 .logo{
     max-width: 4rem;
     max-height: 4rem;
+    
     align-self: center;
     
     border-radius: 50%;
     background-color: var(--text-color);
+}
+
+.logo img{
+    padding: 0.5rem;
 }
 
 .logo-holder{    
@@ -84,7 +103,6 @@ header{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    
 }
 
 .logo-holder:hover .logo{
