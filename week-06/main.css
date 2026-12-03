@@ -1,0 +1,51 @@
+#clock{
+    position: absolute;
+    height:60vw;
+    width:60vw;
+    left: 0; 
+    right: 0;
+    top: 5%; 
+    margin-inline: auto; 
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background-image: url("clock.png");
+    /* source: https://pngtree.com/free-png-vectors/clock-no-hands */
+
+    background-size: cover;
+}
+
+#hours{
+    position: absolute;
+    height:30vw;
+    width: 12px;
+    left: 0; 
+    right: 0;
+    margin-inline: auto; 
+    transform: rotate(0deg);
+}
+
+#minutes{
+    position: absolute;
+    height:20vw;
+    width: 12px;
+    left: 0; 
+    right: 0;
+    margin-inline: auto; 
+    transform: rotate(0deg)
+}
+
+#seconds{
+    position: absolute;
+    height:10vw;
+    width: 12px;
+    left: 0; 
+    right: 0;
+    margin-inline: auto; 
+    transform: rotate(0deg)
+
+}

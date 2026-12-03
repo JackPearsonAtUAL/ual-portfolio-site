@@ -42,6 +42,7 @@
             border:2px solid #0d8f01;
             border-radius: 5vw;
             background: #ebebeb;
+            z-index: 1000;
         }
         li::marker{
             color: #090012;
@@ -65,14 +66,14 @@
     <li><a href = "#w01">Week 01</a></li>
     <li><a href = "#w02">Week 02</a></li>
     <li><a href = "#w03">Week 03</a></li>
-    <li><a href = "#w04">Week 04</a></li>
-    <li><a href = "#w05">Week 05</a></li>
+    <li><a href = "#w04_w05">Week 04 and Week 5</a></li>
     <li><a href = "#w06">Week 06</a></li>
     <li><a href = "#w07">Week 07</a></li>
     <li><a href = "#w08">Week 08</a></li>
     <li><a href = "#w09">Week 09</a></li>
     <li><a href = "#w10">Week 10</a></li>
     <li><a href = "#w11">Week 11</a></li>
+    <li><a href = "#portf">The Portfolio Site</a></li>
 </ul>
 
 <h2 id="ub">Unit Brief</h2>
@@ -167,11 +168,20 @@ If I were to remake this in the future, I would do it on one page and use javasc
 
 
 
-<h2 id="w04">Week 04</h2>
-<h2 id="w05">Week 05</h2>
+<h2 id="w04_w05">Week 04 and Week 05</h2>
+<a href="https://moodle.arts.ac.uk/course/section.php?id=595126#:~:text=Homework%20(weekly%20task)">Link to Week 04 task</a>
+
+<a href="https://moodle.arts.ac.uk/course/section.php?id=595127#:~:text=A%20/%20Pastoral%20Support-,Homework,-For%20this%20weeks">Link to Week 05 task</a>
+
+For these two weeks, we were tasked with designing our portfolio websites.
+
+
+
+
 <h2 id="w06">Week 06</h2>
 <h2 id="w07">Week 07</h2>
 <h2 id="w08">Week 08</h2>
 <h2 id="w09">Week 09</h2>
 <h2 id="w10">Week 10</h2>
 <h2 id="w11">Week 11</h2>
+<h2 id="portf">The Portfolio Site</h2>
