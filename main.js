@@ -8,6 +8,9 @@ const accessibilityIcons = ["images/accessibility-icon.png", "images/close-icon.
 const accessibilityToggleImg = document.getElementById("accessibility-toggle-img");
 const accessibilityClose = document.getElementById("accessibility-close");
 
+// Font Options
+const fontOptions = document.getElementById("font-family-selector");
+
 // Theme Toggle 
 let theme = localStorage.getItem("theme");
 const themeToggle = document.getElementById("theme-toggle");
