@@ -91,7 +91,8 @@ header{
     align-self: center;
     
     border-radius: 50%;
-    background-color: var(--text-color);
+    color: var(--text-color);
+    /* background-color: var(--text-color); */
 }
 
 .logo img{
@@ -264,6 +265,56 @@ nav ul li a:active{
     text-align: center;
     text-decoration: none;
     color: var(--active-link-color);
+}
+
+#accessibility-toggle p{
+    margin: 0;
+    padding: 0;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+    font-weight: 400;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text-color);
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+}
+
+#accessibility-toggle:hover p{
+    font-weight: 800;
+    text-align: center;
+    color: var(--hover-link-color); 
+}
+
+#accessibility-toggle:active p{
+    font-weight: 600;
+    text-align: center;
+    color: var(--hover-link-color); 
+}
+
+#accessibility-menu{
+    margin: 0;
+    padding: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    position: absolute;
+    top: 0;
+
+    display: none;
+
+    z-index: 1001;
+
+    background: var(--bg-color);
+
+    border-radius: 2rem;
+    border: 0.1rem solid var(--text-color);
+
 }
 
 

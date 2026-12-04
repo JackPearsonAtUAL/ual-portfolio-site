@@ -1,6 +1,13 @@
 //----------------------------
 // #region Variables
 
+// Accessibility Toggle
+const accessibilityToggle = document.getElementById("accessibility-toggle");
+const accessibilityMenu = document.getElementById("accessibility-menu");
+const accessibilityIcons = ["images/accessibility-icon.png", "images/close-icon.png"];
+const accessibilityToggleImg = document.getElementById("accessibility-toggle-img");
+const accessibilityClose = document.getElementById("accessibility-close");
+
 // Theme Toggle 
 let theme = localStorage.getItem("theme");
 const themeToggle = document.getElementById("theme-toggle");
@@ -10,6 +17,9 @@ const _html = document.querySelector("html");
 
 //----------------------------
 // #region Event Listeners
+accessibilityToggle.addEventListener("click", toggleAccessibilityMenu);
+accessibilityClose.addEventListener("click", toggleAccessibilityMenu);
+
 themeToggle.addEventListener("click", swapThemeSetting);
 
 // #endregion
@@ -22,6 +32,17 @@ getThemeSetting();
 
 //----------------------------
 // #region Functions
+
+function toggleAccessibilityMenu(){
+    if (accessibilityMenu.style.display === "block") {
+        accessibilityMenu.style.display = "none";
+        accessibilityToggleImg.src = accessibilityIcons[0];
+    } 
+    else {
+        accessibilityMenu.style.display = "block";
+        accessibilityToggleImg.src = accessibilityIcons[1];
+    }
+}
 
 function getThemeSetting() {
     if (theme === "dark") {
